@@ -1,4 +1,4 @@
-/* Sustituye el marcador de la foto por la imagen configurada. */
+/* Garantiza que la foto configurada se muestre en el hero sin parpadeo. */
 (function (App) {
   'use strict';
 
@@ -9,11 +9,20 @@
 
     if (!src || !holder) return;
 
+    var existing = holder.querySelector('img');
+    if (existing && existing.getAttribute('src') === src) {
+      holder.className = 'foto ok';
+      holder.removeAttribute('role');
+      return;
+    }
+
     var image = document.createElement('img');
     image.src = src;
-    image.alt = 'Foto de Harold Castro';
+    image.alt = 'Harold Castro';
+    image.setAttribute('data-i18n-alt', 'photo.alt');
     image.width = 180;
     image.height = 180;
+    image.decoding = 'async';
 
     holder.innerHTML = '';
     holder.className = 'foto ok';
