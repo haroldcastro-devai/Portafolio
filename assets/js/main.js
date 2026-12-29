@@ -9,5 +9,6 @@
     App.initCounters();
     App.initReveal();
     App.initNavigation();
+    App.initI18n();
   });
 })(window.Portfolio);

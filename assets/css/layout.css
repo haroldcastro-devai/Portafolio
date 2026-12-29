@@ -25,6 +25,60 @@ header .w {
   font-size: 1.1rem;
   text-decoration: none;
   margin-right: auto;
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--deep);
+}
+
+.lang-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--mut);
+  font-family: var(--sans);
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  line-height: 1;
+  padding: 6px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: color .2s, background .2s;
+}
+
+.lang-btn:hover {
+  color: var(--text);
+}
+
+.lang-btn.is-active {
+  background: var(--sig);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.lang-sep {
+  color: var(--line);
+  font-size: .72rem;
+  user-select: none;
+}
+
+.header-actions .btn {
+  white-space: nowrap;
 }
 
 nav {
