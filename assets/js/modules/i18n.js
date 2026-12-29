@@ -17,9 +17,7 @@
       'nav.hire': 'Contratar',
       'lang.aria': 'Selector de idioma',
 
-      'photo.placeholder.aria': 'Espacio reservado para la foto de Harold Castro',
-      'photo.placeholder.label': 'Tu foto<br>180 × 180 px',
-      'photo.alt': 'Foto de Harold Castro',
+      'photo.alt': 'Harold Castro',
 
       'hero.live': 'Disponible para empleo y proyectos en remoto',
       'hero.h1': 'Sistemas de IA, aplicaciones web y automatización que funcionan en producción.',
@@ -151,9 +149,7 @@
       'nav.hire': 'Hire Me',
       'lang.aria': 'Language selector',
 
-      'photo.placeholder.aria': 'Placeholder for Harold Castro photo',
-      'photo.placeholder.label': 'Your photo<br>180 × 180 px',
-      'photo.alt': 'Photo of Harold Castro',
+      'photo.alt': 'Harold Castro',
 
       'hero.live': 'Available for remote roles and projects',
       'hero.h1': 'AI systems, web applications, and automation built for production.',
@@ -354,10 +350,12 @@
       }
     });
 
-    var photoImg = document.querySelector('#foto img');
-    if (photoImg) {
-      photoImg.setAttribute('alt', strings['photo.alt']);
-    }
+    App.select('[data-i18n-alt]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n-alt');
+      if (Object.prototype.hasOwnProperty.call(strings, key)) {
+        el.setAttribute('alt', strings[key]);
+      }
+    });
 
     updateToggleUI(target);
 

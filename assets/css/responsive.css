@@ -75,6 +75,10 @@
     padding: 7px 12px;
     font-size: .82rem;
   }
+
+  .id {
+    flex-wrap: wrap;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
