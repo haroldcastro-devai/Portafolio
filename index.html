@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Harold Castro | Arquitecto de sistemas de IA</title>
-<meta name="description" content="Arquitecto de sistemas de IA. Agentes de voz en producción, auditoría de llamadas y plataformas web a medida. Disponible en remoto.">
+<title>Harold Castro | IA de Voz, Backend y Sistemas Web</title>
+<meta name="description" content="Sistemas de IA de voz en producción, auditoría de llamadas, aplicaciones web con Django/FastAPI y automatización. Disponible en remoto.">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <script src="assets/js/js-class.js"></script>
 <link rel="stylesheet" href="assets/css/base.css">
@@ -64,7 +64,7 @@
 <p class="lead">Una selección de los proyectos más recientes que me representan, descritos por lo que hacen, sin nombres de clientes ni datos internos.</p>
 
 <article class="case" data-v="voz">
-<div><p class="tag">IA de voz</p><h3>Agente de voz para ventas salientes</h3><p>Un agente que conversa por teléfono en tiempo real, con baja latencia, sin perder las grabaciones y con capacidad para crecer de decenas a cientos de llamadas a la vez.</p></div>
+<div><p class="tag">IA de voz</p><h3>Agente de voz para ventas salientes</h3><p>Agente de voz en tiempo real para llamadas salientes, con baja latencia, trazabilidad de audio y escalamiento validado de 15 a 30 llamadas simultáneas (hasta 100 en equipo en AWS GPU g5).</p></div>
 <div>
 <div class="flow"><b>Llamada</b><i>→</i><b>Asterisk</b><i>→</i><b>NeMo + Triton</b><i>→</i><b>Gemini</b><i>→</i><b>Voz</b><i>→</i><b>Llamada</b></div>
 <div class="chips"><span>Python</span><span>NVIDIA NeMo</span><span>Triton</span><span>LLM</span><span>Gemini</span><span>Asterisk</span><span>RabbitMQ</span><span>AWS</span><span>Docker</span></div>
@@ -74,7 +74,7 @@
 <li>Reconocimiento de voz con NVIDIA NeMo servido con Triton, y Gemini como modelo.</li>
 <li>Prompt comprimido de unos 22.000 a unos 4.900 caracteres para reducir la latencia.</li>
 <li>RabbitMQ para que ningún audio se pierda camino a S3.</li>
-<li>Dimensionado en AWS con GPU para pasar de unos 30 a entre 100 y 200 agentes, con administración solo por VPN.</li>
+<li>Escalado de 15 a 30 llamadas simultáneas con una nueva arquitectura; en equipo, capacidad ampliada hasta 100 en instancias AWS GPU g5 con mayor VRAM y administración restringida por VPN.</li>
 <li>Auditoría de migración y de deuda técnica para decidir el camino a producción.</li>
 </ul></details>
 </div>
@@ -103,6 +103,7 @@
 <div class="chips"><span>Python</span><span>Django</span><span>WhisperX</span><span>PyAnnote</span><span>LLM</span><span>Gemini</span><span>MySQL</span><span>GitHub Actions</span></div>
 <div class="vid" hidden role="button" tabindex="0" aria-label="Reproducir el video de este proyecto"><div class="wave" aria-hidden="true"></div><span class="pl"></span></div>
 <details class="more"><summary>Ver detalle técnico</summary><ul>
+<li>Sistema SindyBot (desarrollado en solitario), procesando más de 150 audios por hora para evaluar cumplimiento legal y de calidad en lote.</li>
 <li>Transcripción con WhisperX y separación de vendedor y cliente con PyAnnote, sobre GPU.</li>
 <li>Evaluación del guion con Gemini y extracción de datos clave.</li>
 <li>Carga por lotes desde Excel y reportes exportables.</li>
@@ -148,10 +149,10 @@
 
 <section id="experiencia" class="section-alt"><div class="w">
 <h2>Experiencia</h2>
-<p class="lead">Del trabajo independiente a liderar la arquitectura de sistemas de IA.</p>
+<p class="lead">Trayectoria técnica entre desarrollo independiente, auditoría con IA y sistemas de voz en producción.</p>
 <div class="tl">
-<article><time>Mar 2025 a oct 2026</time><h3>Desarrollador de IA</h3><p>Empresa de marketing y servicios. Arquitecto principal de un agente de voz con IA en producción: pipeline, infraestructura en AWS, escalamiento y auditoría de migración.</p></article>
-<article><time>Mar 2023 a feb 2025</time><h3>Desarrollador de IA</h3><p>Empresa de marketing. Diseñé y desarrollé un sistema de auditoría de llamadas de venta de seguros, con aplicación web, reportes y despliegue con Docker.</p></article>
+<article><time>Mar 2025 a oct 2026</time><h3>Desarrollador (Sistemas de IA de Voz)</h3><p>Compañía de Marketing y Servicios S.A.S. Diseñé y puse en producción en solitario un agente de voz con IA para ventas salientes: pipeline con NeMo, Triton, Gemini, Asterisk/FreePBX y RabbitMQ; escalado de 15 a 30 llamadas (hasta 100 en equipo en AWS GPU g5), compresión de prompt (~22.000 a ~4.900 caracteres) y auditoría de migración.</p></article>
+<article><time>Mar 2023 a feb 2025</time><h3>Líder Digital / Desarrollador de IA</h3><p>CREAMOS MARKETING LTDA. Etapa inicial en misión vía Contactamos de Colombia S.A.S. (03/2023–03/2024) y contratación directa (04/2024–02/2025). Desarrollé en solitario SindyBot (150+ audios/hora) con WhisperX, PyAnnote, Gemini, Django, Docker y GitHub Actions.</p></article>
 <article><time>2006 a hoy</time><h3>Desarrollador de software y consultor de TI independiente</h3><p>Aplicaciones web a medida, tiendas en línea, plataformas Moodle, redes y soporte para clientes y proyectos propios.</p></article>
 </div>
 <div class="edu"><h3>Educación</h3><p>Ingeniería de Sistemas, UNIMINUTO. En curso, con grado previsto en 2027.</p></div>
