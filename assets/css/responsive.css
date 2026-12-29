@@ -3,6 +3,10 @@
    ========================================================================== */
 
 @media (max-width: 820px) {
+  header .w {
+    gap: 12px;
+  }
+
   nav {
     display: none;
   }
@@ -41,6 +45,35 @@
 
   section {
     padding: 56px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  header .w {
+    padding: 0 14px;
+    gap: 8px;
+  }
+
+  .brand {
+    font-size: 1rem;
+  }
+
+  .header-actions {
+    gap: 8px;
+  }
+
+  .lang-switch {
+    padding: 2px;
+  }
+
+  .lang-btn {
+    padding: 5px 8px;
+    font-size: .72rem;
+  }
+
+  .header-actions .btn {
+    padding: 7px 12px;
+    font-size: .82rem;
   }
 }
 
